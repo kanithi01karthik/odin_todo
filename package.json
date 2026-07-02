@@ -1,0 +1,31 @@
+{
+  "name": "odin_todo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "webpack serve --open --config webpack.dev.js",
+    "build": "webpack --config webpack.prod.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kanithi01karthik/odin_todo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/kanithi01karthik/odin_todo/issues"
+  },
+  "homepage": "https://github.com/kanithi01karthik/odin_todo#readme",
+  "devDependencies": {
+    "css-loader": "^7.1.4",
+    "date-fns": "^4.4.0",
+    "html-webpack-plugin": "^5.6.7",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.108.3",
+    "webpack-cli": "^7.1.0",
+    "webpack-dev-server": "^5.2.5"
+  }
+}
