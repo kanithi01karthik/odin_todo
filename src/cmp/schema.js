@@ -1,5 +1,5 @@
 import { v4 } from "uuid";
-class TodoItem {
+export class TodoItem {
   constructor(
     whichList,
     title,
@@ -28,7 +28,7 @@ class TodoItem {
   }
 }
 
-class TodoList {
+export class TodoList {
   constructor(whichProject, title, description) {
     this.whichProject = whichProject.id;
     this.id = v4();
@@ -46,7 +46,7 @@ class TodoList {
   }
 }
 
-class Project {
+export class Project {
   constructor(title, description) {
     this.id = v4();
     this.title = title;

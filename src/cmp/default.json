@@ -1,0 +1,51 @@
+{
+  "projects": [
+    {
+      "id": "d3b07384-d113-4ce6-a5cc-9c6b8bf586d3",
+      "title": "Default Project",
+      "description": "This is your default workspace project.",
+      "todoLists": [
+        {
+          "whichProject": "d3b07384-d113-4ce6-a5cc-9c6b8bf586d3",
+          "id": "72153df7-8742-498c-8515-bdf97de771eb",
+          "title": "Work",
+          "description": "Tasks related to professional work.",
+          "todoItems": [
+            {
+              "whichList": "72153df7-8742-498c-8515-bdf97de771eb",
+              "title": "Set up project structure",
+              "description": "Initialize repository, setup webpack, and configure build tools.",
+              "dueDate": "2026-07-10",
+              "priority": "High",
+              "isCompleted": true
+            },
+            {
+              "whichList": "72153df7-8742-498c-8515-bdf97de771eb",
+              "title": "Implement Storage Processor",
+              "description": "Write logic for reading from and writing to local storage with fallback default JSON.",
+              "dueDate": "2026-07-15",
+              "priority": "High",
+              "isCompleted": false
+            }
+          ]
+        },
+        {
+          "whichProject": "d3b07384-d113-4ce6-a5cc-9c6b8bf586d3",
+          "id": "2d3b246a-7bfd-4dfb-9db3-4318c531d044",
+          "title": "Personal",
+          "description": "Personal daily tasks and errands.",
+          "todoItems": [
+            {
+              "whichList": "2d3b246a-7bfd-4dfb-9db3-4318c531d044",
+              "title": "Buy groceries",
+              "description": "Milk, eggs, bread, and coffee beans.",
+              "dueDate": "2026-07-06",
+              "priority": "Medium",
+              "isCompleted": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
